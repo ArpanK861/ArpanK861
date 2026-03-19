@@ -8,7 +8,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ArpanK861&label=Profile%20views&color=0e75b6&style=flat" alt="ArpanK861" /> </p>
 
 - 🌱 I’m currently exploring **Generative AI**
-- 🛠️ I work with **Python, Django, DRF, Redis, Celery, C++, JS**
+- 🛠️ I work with **Python, Django, DRF, Redis, Celery, C++, JS, Nodejs, ExpressJS**
 - 📫 Reach me at **arpan02kundu@gmail.com**
 
 
